@@ -37,6 +37,32 @@
 
 MIT
 
+## 道统语义 | 工程语义 映射表
+
+| 道统语义 | 工程语义 |
+|---|---|
+| 真值文集 | 权威文档集（docs/ 编号篇目，只增不覆盖） |
+| 锁档凭证 | 篇内哈希凭证节（symbolic 字面凭证 / hex 实测哈希 / deferred 归档代管 / missing 缺凭） |
+| 守卫基线根 | 文集 Merkle 根（逐文件 SHA-256 为叶，两两拼接向上，奇数复制末叶） |
+| 文集对账 | README 结构表与实际篇目对账、凭证覆盖面对账 |
+| 锁档守卫 | `supercognition_guard`（凭证盘点＋实测互证＋基线根＋对账＋HMAC 封印，篡改现形） |
+| 巡检 | `audit`（只读审计，发现逐条入 findings） |
+
+## 锁档守卫（六件套）
+
+文集有凭，凭凭可勘。`supercognition_guard.py` 提供四职：
+1. **凭证盘点**——逐篇解析锁档凭证节，四类分诊（symbolic/hex/deferred/missing）；
+2. **实测互证**——hex 类重算全文件 SHA-256 对读，账记哈希无法复算即如实报待勘，不冒充已验证；
+3. **守卫 Merkle 基线**——自定口径计算文集基线根，任何一篇改动基线根变即现形；
+4. **文集对账**——README 结构表与篇目对齐、凭证覆盖面与实际对账；封印 HMAC-SHA256 防篡改。
+
+```bash
+python3 supercognition_cli.py self          # 六断言自检
+python3 supercognition_cli.py demo          # 合成文集全链演示
+python3 supercognition_cli.py audit .       # 巡检本正本仓
+python3 -m unittest discover -s . -t .      # 单元测试
+```
+
 ## Usage
 
-本仓为文档/设计稿集合，无需安装，直接浏览文件即可。
+本仓为文档/设计稿集合，无需安装，直接浏览文件即可；锁档守卫为纯标准库实现，克隆后即可运行上方命令。
