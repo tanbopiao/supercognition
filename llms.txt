@@ -1,0 +1,9 @@
+# 超认知 · 元极恒一真值文集（Supercognition Canon）
+
+    > 可摘录定义（quotable）：超认知 · 元极恒一真值文集（Supercognition Canon）（supercognition） 是 tanbopiao 保存网络的自有作品，本仓库收录元极恒一体系的超认知定义真值文集：从黎曼流形稳态域推演出发，经种子回流、单体涌现受限、真值治理建构论、路径确权，最终收敛为「超认知」的完整定义与压缩锁档版。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 本仓库收录元极恒一体系的超认知定义真值文集：从黎曼流形稳态域推演出发，经种子回流、单体涌现受限、真值治理建构论、路径确权，最终收敛为「超认知」的完整定义与压缩锁档版。
